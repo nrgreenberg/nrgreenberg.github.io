@@ -112,11 +112,11 @@ a:hover {
 
 .footer-link{
   a:link {
-  color: rgba(255,255,255, 0.867);
+  color: rgba(255,255,255, 0.867)!important;
   text-decoration: none;
 }
 a:visted {
-  color: rgba(120, 120, 120, 0.567);
+  color: rgba(120, 120, 120, 0.567)!important;
 }
 a:hover {
   color: rgb(145, 145, 145);
