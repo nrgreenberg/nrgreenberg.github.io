@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Race to Save 100 Years(1997)</title>
+        <!-- <meta name="keywords" content="HTML and CSS"> -->
+        <meta name="description" content="race to save 100 years">
+        <meta name="author" content="N. G.">
+        <link rel="icon" type="image/x-icon" href="../img/film_reel.ico">
+        <!-- <meta http-equiv="refresh" content="30">  -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--#this is important for every website - it loads the website at 100% -->
+        <link rel="stylesheet" href="../css/mystyle.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Glass+Antiqua&family=Limelight&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Questrial&display=swap" rel="stylesheet">  
+        <style>
+
+            body, html {
+            height: 100%;
+            margin: 0;
+            }
+            
+            /* Parallax images */
+            .bgimg-1,.bgimg-2,.bgimg-3 {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+            background-attachment:fixed;
+            background-position:bottom left;
+            background-repeat:no-repeat;
+            background-size:cover;
+            } 
+
+
+            .bgimg-3 {
+            background-image:url("../img/film_can.jpg");
+            min-height:75%;
+            top:0px;
+            }
+
+            .w3-hover-opacity {
+            cursor:pointer;}
+
+            #navbar{
+                a{
+                    color:#b7b7b7!important;
+                }
+            }
+
+        
+        </style>
+    </head>
+    <body>
+        <div id="navbar">
+        <a href="homepage.html" id="logo" style="logo">FOUNDATION FOR<br>ARCHIVAL CINEMA</a>
+        <div id="navbar-right">
+            <a href="about.html">ABOUT</a>
+            <a href="Screenings.html">SCREENINGS</a>
+            <a href="gallery.html">GALLERY</a>
+        </div>
+        </div>
+
+
+
+        <div class="bgimg-3">
+            <div class="hero-text">
+                <h1><span>Race to Save <br>100 Years (1997)</span></h1> 
+            </div>
+        </div>
+
+       
+    </div>
+    <div class="main-content-container">
+<div class="main-content">
+        <div class="row">
+            <div class="event">
+                <p>As the documentary points out, 85 percent of all silent pictures are gone forever because of neglect, abuse, and improper storage of original prints. This film stresses the importance of saving these and more recent films as cultural documents that have become part of our shared history. It also takes the viewer through the painstaking process of film restoration, and highlights some of the organizations and individuals who are spear-heading this movement.</p>
+            <!--Information from https://www.imdb.com/title/tt0128429/plotsummary/?ref_=tt_ov_pl-->
+            </div>
+
+        <div class="event-details">
+        <h3>Film Details</h3>
+        <ul class="event-list">
+            <li><b>Director:</b> Scott Benson</li>
+            <li><b>Production Company:</b> Turner Entertainment</li>
+            <li><b>Writers:</b> John de Groo and Mary Adair Kaiser</li>
+            <li><b>Music:</b> Max Steiner</li>
+            <li><b>Running time:</b> 57 minutes</li>
+        </ul>
+        <h3>Date & Time</h3>
+        <ul class="event-list">
+            <li><b>Date:</b> Friday Dec 4, 2026</li>
+            <li><b>Event Time:</b> 18:00 - 22:00</li>
+            <li><b>Location:</b> DeSeve Auditorium</li>
+        </ul>
+        </div>
+        </div>
+        </div>
+        </div>
+     
+        <div class="footer">
+        <div class="footer-container footer-link">
+             <div class="footer-details-left">
+                <p>
+                <a href="homepage.html">HOME</a><br>
+                <a href="about.html">ABOUT</a><br>
+                <a href="screenings.html">SCREENINGS</a><br>
+                <a href="gallery.html">GALLERY</a></p>
+            </div>
+            <div class="footer-details-right">
+                <p>
+               <span>Université Concordia University<br>
+                1400 boul. De Maisonneuve Blvd. O/W.<br>
+                LB-125 cinéma DeSeve<br>
+                <a href="mailto:info@foundationarchivalcinema.org">info@foundationarchivalcinema.org</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    
+     <div class="post-footer-container">
+    <div class="post-footer-item">
+        <p>© 2026 Foundation for Archival Cinema — All rights reserved.</p>
+    </div>
+</div>
+     <script>
+    // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
+    window.onscroll = function() {scrollFunction()};
+
+  function scrollFunction() {
+    if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+        document.getElementById("navbar").style.padding = "5px";
+        document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.704)";
+        document.getElementById("logo").style.fontSize = "18px";
+        document.getElementById("logo").style.lineHeight = "1.2";
+    } else {
+        document.getElementById("navbar").style.padding = "15px";
+        document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.0)";
+        document.getElementById("logo").style.fontSize = "20px";
+        document.getElementById("logo").style.lineHeight = "1.5";
+
+    }
+    }
+    </script>
+    </body>
+</html>
