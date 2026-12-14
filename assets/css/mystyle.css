@@ -332,7 +332,7 @@ p.info {
             }
 
             #navbar a:hover {
-            /* background-color: #ddd; */
+            background-color: #ddd; 
             color: rgb(255, 255, 129);
             color: #fff;
             text-align: center;
@@ -369,7 +369,7 @@ p.info {
   font-size: 32px;
 }
 
-/* ul.topnav {
+ul.topnav {
   list-style-type: none;
   margin: 0;
   padding: 0;
@@ -389,7 +389,7 @@ ul.topnav li a {
   font-weight: 400;
   font-style: normal;
   font-size:18px;
-} */
+} 
 
 ul.topnav li a:hover:not(.active) {
   /* background-color: #1111113d; */
@@ -408,16 +408,6 @@ ul.topnav li.right {float: right;}
   ul.topnav li {float: none;}
 }
 
-/* .dropdown-menu {
-  @media screen and (max-width: 400px) {
-
-    }
-} */
-
-
-/* li a:hover, .dropdown:hover .dropbtn {
-} */
-
 
 .row {  
   display: flex;
@@ -428,7 +418,6 @@ ul.topnav li.right {float: right;}
 
 .event {
   flex: 60%;
-  background-color: white;
   padding-left: 0px;
   padding-right: 15px;
   p{
