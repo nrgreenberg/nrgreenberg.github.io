@@ -341,7 +341,7 @@ p.info {
                 font-weight: 400;
                 font-style: normal;
                 letter-spacing:-.5px;
-                font-size:20px;
+                font-size:24px;
                 line-height: 1.8;
                 border-color: white;
             }
@@ -378,6 +378,9 @@ p.info {
             #navbar-right {
                 float: none;
             }
+          #logo a {
+            font-size: 32px!important;
+          }
 }
 
 .logo{
