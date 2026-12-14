@@ -67,10 +67,11 @@ p{
   font-style: normal;
   margin-left:0px;
   margin-right:10px;
+  line-height:1.8;
 }
 
 .event-details h3{
-  margin-left: 10px;target="_self" 
+  margin-left: 10px;
   font: size 18px;
   font-style: bold;
 }
@@ -438,7 +439,7 @@ li.dropdown {
   padding-left: 0px;
   padding-right: 30px;
   p{
-    line-height: 1.25;
+    line-height: 1.8;
     font-size:18px;
   }
   border-right: 3px solid black;
