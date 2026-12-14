@@ -162,10 +162,9 @@ a:hover {
   font-weight: <weight>;
   font-style: normal;
   margin:inherit;
-}
-
-.button a{
-  color: white!important;
+  a:hover{
+  color: black;
+  }
 }
 
 
@@ -727,11 +726,11 @@ div.desc {
 
 .masked-text {
   font-weight: 800;
-  background: url(../img/film-strip-2.jpg);
+  /* background: url(../img/film-strip-2.jpg);
   -webkit-background-clip: text;
-  background-clip: text;
+  background-clip: text; */
   /* color: transparent; */
-  background-attachment: fixed;
+  /* background-attachment: fixed; */
   margin-top: 30px;
   margin-bottom: 30px;
 }
