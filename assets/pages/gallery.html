@@ -272,11 +272,12 @@
 </div>
       <script>
         // Get the modal
-        for (let i = 0; i<22; i++){
         var modal = document.getElementById("myModal");
-        
+
         // Get the image and insert it inside the modal - use its "alt" text as a caption
-        var img = document.getElementById(i);
+        var i;
+        for (let i = 0; i<22; i++){
+        var img = document.getElementById(i);}
         var modalImg = document.getElementById("img01");
         var captionText = document.getElementById("caption");
         img.onclick = function(){
@@ -292,7 +293,7 @@
         span.onclick = function() { 
           modal.style.display = "none";
         }
-        }
+    
 
           
     // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
