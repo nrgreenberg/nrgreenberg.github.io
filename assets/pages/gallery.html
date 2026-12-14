@@ -57,43 +57,41 @@
             padding: 0 4px;
             }
             
-            .gallery-image {
+            .gallery-column img {
             margin-top: 8px;
             vertical-align: middle;
             width: 100%;
             display: block;
             }
 
-        
-            .gallery-overlay {
-              position: absolute;
-              top: 0;
-              bottom: 0;
-              left: 0;
-              right: 0;
-              height: 100%;
-              width: 100%;
-              opacity: 0;
-              transition: .5s ease;
-              background-color: #008CBA;
-            }
             
-
-            .gallery-image:hover .gallery-overlay {
-                opacity: .8;
-            }
-
-            .gallery-text {
-              color: white;
-              font-size: 20px;
-              position: absolute;
-              top: 50%;
-              left: 50%;
-              -webkit-transform: translate(-50%, -50%);
-              -ms-transform: translate(-50%, -50%);
-              transform: translate(-50%, -50%);
-              text-align: center;
-            }
+            .alt-wrap { 
+                  display: block;
+                  position: relative;
+                  margin: 20px;
+                  color: whitesmoke;
+                }
+            
+              /* The alt text itself */
+              /* Will be added with js */
+                .alt-wrap p.alt {
+                  position: absolute;
+                  opacity: 0; /* hide initially */
+                  left: 0; right: 0; bottom: 0;
+                  margin: 0;
+                  padding: 15px;
+                  font-size: 14px;
+                  line-height: 22px;
+                  background-color: rgba(0,0,0,0.8);
+                  transition: all 300ms ease;
+                  transition-delay: 300ms;
+                }
+            
+              /* Hovering over the wrapper shows its alt p*/
+                .alt-wrap:hover > p.alt { 
+                  opacity: 1; 
+                  transition-delay: 0s;
+                }
 
 
             
@@ -146,36 +144,33 @@
         <br><br>
         <div class="gallery-row"> 
         <div class="gallery-column">
-            <img class="gallery-image" alt="Close-up of 16mm Projector" src="../img/gallery-1.JPG" style="width:100%">
-            <div class="gallery-overlay">
-                   <div class="gallery-text">Hello World</div>
-              </div>
-            <img class="gallery-image"alt="Cinema Theatre" src="../img/gallery-2.JPG" style="width:100%">
-            <img class="gallery-image" alt="Close-up of 35mm Optical Sound Head" src="../img/gallery-3.JPG" style="width:100%">
-            <img class="gallery-image"alt="Close-up of 35mm Projector" src="../img/gallery-4.JPG" style="width:100%">
-            <img class="gallery-image" alt="3000 Foot 35mm Reel" src="../img/gallery-17.JPG" style="width:100%">
-            <img class="gallery-image" alt="Close-up of 35mm Dolby Digital Sound Head" src="../img/gallery-21.JPG" style="width:100%">
+            <img alt="Close-up of 16mm Projector" src="../img/gallery-1.JPG" style="width:100%">
+            <img alt="Cinema Theatre" src="../img/gallery-2.JPG" style="width:100%">
+            <img alt="Close-up of 35mm Optical Sound Head" src="../img/gallery-3.JPG" style="width:100%">
+            <img alt="Close-up of 35mm Projector" src="../img/gallery-4.JPG" style="width:100%">
+            <img alt="3000 Foot 35mm Reel" src="../img/gallery-17.JPG" style="width:100%">
+            <img alt="Close-up of 35mm Dolby Digital Sound Head" src="../img/gallery-21.JPG" style="width:100%">
         </div>
         <div class="gallery-column">
-            <img class="gallery-image" alt="Close-up of 16mm Projector and Lens" src="../img/gallery-5.JPG" style="width:100%">
-            <img class="gallery-image" alt="Close-up of 35mm Projector" src="../img/gallery-6.JPG" style="width:100%">
-            <img class="gallery-image" alt="Instrument Panel at Rear of 35mm Projector Lighthouse" src="../img/gallery-7.JPG" style="width:100%">
-            <img class="gallery-image" alt="16mm Projector " src="../img/gallery-8.JPG" style="width:100%">
-            <img class="gallery-image" alt="Projection Booth" src="../img/gallery-18.JPG" style="width:100%">
+            <img alt="Close-up of 16mm Projector and Lens" src="../img/gallery-5.JPG" style="width:100%">
+            <img alt="Close-up of 35mm Projector" src="../img/gallery-6.JPG" style="width:100%">
+            <img alt="Instrument Panel at Rear of 35mm Projector Lighthouse" src="../img/gallery-7.JPG" style="width:100%">
+            <img alt="16mm Projector " src="../img/gallery-8.JPG" style="width:100%">
+            <img alt="Projection Booth" src="../img/gallery-18.JPG" style="width:100%">
         </div>  
         <div class="gallery-column">
-            <img id="12" alt="35mm Projector Front with Adjustment Knobs" src="../img/gallery-9.JPG" style="width:100%">
-            <img id="13" alt="35mm Frame Counter" src="../img/gallery-10.JPG" style="width:100%">
-            <img id="14" alt="Rear of 35mm Projector Lighthouse" src="../img/gallery-11.JPG" style="width:100%">
-            <img id="15" alt="35mm Projector, side view" src="../img/gallery-12.JPG" style="width:100%">
-            <img id="16" alt="Close-Up of Metal Film Can" src="../img/gallery-19.JPG" style="width:100%">
+            <img alt="35mm Projector Front with Adjustment Knobs" src="../img/gallery-9.JPG" style="width:100%">
+            <img alt="35mm Frame Counter" src="../img/gallery-10.JPG" style="width:100%">
+            <img alt="Rear of 35mm Projector Lighthouse" src="../img/gallery-11.JPG" style="width:100%">
+            <img alt="35mm Projector, side view" src="../img/gallery-12.JPG" style="width:100%">
+            <img alt="Close-Up of Metal Film Can" src="../img/gallery-19.JPG" style="width:100%">
         </div>
         <div class="gallery-column">
-            <img id="17" alt="Projection Booth" src="../img/gallery-13.JPG" style="width:100%">
-            <img id="18" alt="16mm Projector" src="../img/gallery-14.JPG" style="width:100%">
-            <img id="19" alt="35mm Projector" src="../img/gallery-15.JPG" style="width:100%">
-            <img id="20" alt="35mm Projector" src="../img/gallery-16.JPG" style="width:100%">
-            <img id="21" alt="35mm Frame Counter" src="../img/gallery-20.JPG" style="width:100%">
+            <img alt="Projection Booth" src="../img/gallery-13.JPG" style="width:100%">
+            <img alt="16mm Projector" src="../img/gallery-14.JPG" style="width:100%">
+            <img alt="35mm Projector" src="../img/gallery-15.JPG" style="width:100%">
+            <img alt="35mm Projector" src="../img/gallery-16.JPG" style="width:100%">
+            <img alt="35mm Frame Counter" src="../img/gallery-20.JPG" style="width:100%">
         </div>
         </div>
 
@@ -222,23 +217,39 @@
     </div>
 </div>
       <script>
-   
-    // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
-    window.onscroll = function() {scrollFunction()};
+               // Wrap every .img in a div
+              // 1. For all items with class .img...
+              // 2. Wrap them in a div
+              $(".img").wrap('<div class="alt-wrap"/>');
+            
+            // Add alt text after each .img
+              // 1. For all items with class .img...
+              // 2. Run a function for each of them...
+              // 3. To add a p element after it
+              // 5. Containing that element's alt text
+              $(".img").each(function() {
+                $(this).after('<p class="alt">' + $(this).attr('alt') + '</p>');
+              })
+            
+            // CSS shows/hides the alt text on hover
 
-  function scrollFunction() {
-    if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
-        document.getElementById("navbar").style.padding = "5px";
-        document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.704)";
-        document.getElementById("logo").style.fontSize = "24px";
-        document.getElementById("logo").style.lineHeight = "1.2";
-    } else {
-        document.getElementById("navbar").style.padding = "15px";
-        document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.0)";
-        document.getElementById("logo").style.fontSize = "32px";
-        document.getElementById("logo").style.lineHeight = "1.5";
-    }
-    }
+
+            // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
+            window.onscroll = function() {scrollFunction()};
+
+          function scrollFunction() {
+            if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+                document.getElementById("navbar").style.padding = "5px";
+                document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.704)";
+                document.getElementById("logo").style.fontSize = "24px";
+                document.getElementById("logo").style.lineHeight = "1.2";
+            } else {
+                document.getElementById("navbar").style.padding = "15px";
+                document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.0)";
+                document.getElementById("logo").style.fontSize = "32px";
+                document.getElementById("logo").style.lineHeight = "1.5";
+            }
+            }
 
 
     </script>
