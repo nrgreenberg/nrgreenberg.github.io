@@ -612,7 +612,6 @@ div.team-item p {
 
 div.team-item div.details{
   margin-top:0px!important;
-  font-size:18px;
   font-family: "Questrial", sans-serif;
   font-weight: 800;
   font-style: normal;
@@ -633,7 +632,7 @@ div.team-item div.details{
 }
 
 .team-item-overlay-text {
-   font-size: 20px;
+   font-size: 24px;
   color: #FFFFFF;
   position: absolute;
   top: 50%;
