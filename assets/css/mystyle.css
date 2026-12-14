@@ -116,6 +116,7 @@ a:hover {
   color: rgba(255,255,255, 0.867)!important;
   text-decoration: none;
 }
+  
 a:visted {
   color: rgba(120, 120, 120, 0.567)!important;
 }
@@ -506,7 +507,12 @@ bottom:0px;
   color: rgb(255, 255, 255)!important;
 }
 
-
+.footer a{
+  a:link {
+  color: rgba(255,255,255, 0.867)!important;
+  text-decoration: none;
+  }
+  
 
 .footer-container {  
   display: flex;
