@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <title>Gallery</title>
         <meta name="keywords" content="image gallery">
+        <meta name="keywords" content="image gallery">
         <meta name="description" content="gallery page">
         <meta name="author" content="N. G.">
         <link rel="icon" type="image/x-icon" href="../img/film_reel.ico">
@@ -25,6 +26,7 @@
 
 
             /* Parallax images */
+            
             
              .bgimg-1,.bgimg-2,.bgimg-3 {
             /* background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)); */
@@ -48,6 +50,7 @@
                 padding: 0 4px;
                 position: relative;
             }
+            
             
             .gallery-column {
             -ms-flex: 25%; /* IE10 */
@@ -155,6 +158,7 @@
         <div id="navbar-right">
             <a href="about.html">ABOUT</a>
             <a href="screenings.html">SCREENINGS</a>
+            <a href="screenings.html">SCREENINGS</a>
             <a href="gallery.html">GALLERY</a>
         </div>
         </div>
@@ -228,6 +232,14 @@
           <div id="caption"></div>
         </div>
 
+    </div>
+
+        <div id="myModal" class="modal">
+          <span class="close">&times;</span>
+          <img class="modal-content" id="img01">
+          <div id="caption"></div>
+        </div>
+
 
      
 
@@ -235,17 +247,21 @@
         <div class="footer-container footer-link">
              <div class="footer-details-left">
            
+           
                 <a href="homepage.html">HOME</a><br>
                 <a href="about.html">ABOUT</a><br>
                 <a href="screenings.html">SCREENINGS</a><br>
                 <a href="gallery.html">GALLERY</a>
+                <a href="gallery.html">GALLERY</a>
             </div>
             <div class="footer-details-right">
+               
                
                <span>Université Concordia University<br>
                 1400 boul. De Maisonneuve Blvd. O/W.<br>
                 LB-125 cinéma DeSeve<br>
                 <a href="mailto:info@foundationarchivalcinema.org">info@foundationarchivalcinema.org</a>
+               
                
             </div>
         </div>
@@ -261,6 +277,24 @@
           
             // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
             window.onscroll = function() {scrollFunction()};
+          
+            // When the user scrolls down 80px from the top of the document, resize the navbar's padding and the logo's font size
+            window.onscroll = function() {scrollFunction()};
+
+          function scrollFunction() {
+            if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+                document.getElementById("navbar").style.padding = "5px";
+                document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.704)";
+                document.getElementById("logo").style.fontSize = "24px";
+                document.getElementById("logo").style.lineHeight = "1.2";
+            } else {
+                document.getElementById("navbar").style.padding = "15px";
+                document.getElementById("navbar").style.backgroundColor = "rgba(0, 0, 0, 0.0)";
+                document.getElementById("logo").style.fontSize = "32px";
+                document.getElementById("logo").style.lineHeight = "1.5";
+            }
+            }
+
 
           function scrollFunction() {
             if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
