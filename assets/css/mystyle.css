@@ -31,14 +31,15 @@ h2, h3,h4,h5,h6{
 .main-content-container{
   display: flex;
   justify-content: center;
-  padding-top: 30px;
-  padding-bottom: 30px;
+  padding-top: 50px;
+  padding-bottom: 50px;
 }
 
 .main-content{
-  width:768px;
+  width:800px;
   justify-self: center;
 }
+
 
 h2{
   font-size: 40px;
@@ -80,6 +81,20 @@ p{
   font-style: normal;    
 }
 
+.event ul{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  margin-left:0px;
+  margin-right:10px;
+  line-height:1.8;
+}
+
+.event h3{
+  margin-left: 20px;
+  font: size 18px;
+  font-style: bold;
+}
 .event-details ul{
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -332,7 +347,7 @@ p.info {
             }
 
             #navbar a:hover {
-            background-color: #ddd; 
+            /* background-color: #ddd;  */
             color: rgb(255, 255, 129);
             color: #fff;
             text-align: center;
@@ -568,12 +583,10 @@ div.team-item p {
 
 div.team-item div.details{
   margin-top:0px!important;
-  font-size:16px;
-  color:grey;
+  font-size:18px;
   font-family: "Questrial", sans-serif;
   font-weight: 800;
   font-style: normal;
-
 }
 
 .team-item-overlay {
@@ -592,7 +605,7 @@ div.team-item div.details{
 
 .team-item-overlay-text {
   color: white;
-  font-size: 18px;
+  font-size: 20px;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -604,6 +617,8 @@ div.team-item div.details{
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
 }
+
+
 @media only screen and (max-width: 400px) {
   div.team-container {
     flex-direction: column;}
