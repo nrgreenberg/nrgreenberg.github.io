@@ -8,11 +8,25 @@ h1 {
   font-style: normal;
 }
 
+a{
+  text-decoration:none;
+  color:white;
+}
+
+a:hover{
+  background-color: #64646461;
+}
 
 h2, h3,h4,h5,h6{
   font-family: "Questrial", sans-serif;
   font-weight: 800;
   font-style: normal;
+  a{
+    color:black;
+  }
+  a:hover{
+    color:grey;
+  }
 }
 
 .main-content-container{
@@ -46,6 +60,12 @@ p{
   font-weight: <weight>;
   font-style: normal;
   margin-left:30px;
+  a{
+    color:black!important;
+  }
+  a:hover{
+    color:grey!important;
+  }
 }
 
 /* p{
