@@ -70,7 +70,7 @@ p{
 }
 
 .event-details h3{
-  margin-left: 10px;
+  margin-left: 10px;target="_self" 
   font: size 18px;
   font-style: bold;
 }
@@ -133,7 +133,7 @@ a:hover {
   text-align: center;
   text-decoration: none;
   display: inline-block;
-  font-size: 16px;
+  font-size: 18px;
   cursor: pointer;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -161,7 +161,7 @@ a:hover {
 }
 
 .hero-text span {
-  font-size: 35px;
+  font-size: 48px;
   letter-spacing: 5px;
   line-height: 1.4;
 }
@@ -215,7 +215,7 @@ a:hover {
             }
 
             .homepage-text span {
-                font-size: 40px;
+                font-size: 48px;
                 letter-spacing: 5px;
                 line-height: 1.4;
                 font-weight: bolder;   
@@ -252,10 +252,10 @@ h1.title > span {
 p.info {
     color: rgb(0, 0, 0);
     text-align: left;
-    font-size: 16px;
+    font-size: 18px;
     /* margin-left: 60px; */
     margin-right: 2.5vw;
-    line-height: 1.6;
+    line-height: 1.8;
     a:hover{
       color:#777!important;
     }
@@ -305,8 +305,8 @@ p.info {
                 font-weight: 400;
                 font-style: normal;
                 letter-spacing:-.5px;
-                font-size:18px;
-                line-height: 20px;
+                font-size:20px;
+                line-height: 1.8;
                 border-color: white;
             }
 
@@ -361,7 +361,7 @@ ul.topnav li a {
   font-family: "Limelight", sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-size:16px;
+  font-size:18px;
 }
 
 ul.topnav li a:hover:not(.active) {
@@ -436,7 +436,7 @@ li.dropdown {
   padding-right: 30px;
   p{
     line-height: 1.25;
-    font-size:14px;
+    font-size:18px;
   }
   border-right: 3px solid black;
 }
@@ -451,7 +451,7 @@ li.dropdown {
     overflow: hidden;
     background: fixed;
     line-height: 1.25;
-    font-size:14px;
+    font-size:18px;
   }
 }
 
@@ -459,8 +459,8 @@ li.dropdown {
   display: flex;
   justify-content: center;
   background: fixed;
-  padding-top: .75rem;
-  padding-bottom: .75rem;
+  padding-top: 25px;
+  padding-bottom: 25px;
   background-color: #64646461;
 }
 
@@ -470,7 +470,7 @@ li.dropdown {
 
 .post-footer-item p{
   text-align: center;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing:1.5px;
   line-height:2.0;
   font-weight: 500;
@@ -494,10 +494,9 @@ bottom:0px;
 }
 
 .footer p{
-  font-size: 12px;
+  font-size: 16px;
   letter-spacing:1.5px;
   padding:0px;
-  font-size: 12px;
   letter-spacing:1.5px;
   line-height:2.0;
   font-weight: 500;
@@ -597,7 +596,7 @@ div.team-item div.details{
 
 .team-item-overlay-text {
   color: white;
-  font-size: 16px;
+  font-size: 18px;
   position: absolute;
   top: 50%;
   left: 50%;
