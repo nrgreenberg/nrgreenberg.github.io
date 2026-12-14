@@ -131,11 +131,11 @@ a:hover {
 }
 }
 
-/* .footer-link{
+.footer-link{
   a:link {
   color: rgba(255,255,255, 0.867)!important;
   text-decoration: none;
-} */
+}
   
 /* a:visted {
   color: rgba(120, 120, 120, 0.567)!important;
@@ -493,9 +493,9 @@ padding-right: 25px;
   overflow-wrap: anywhere;
   padding:0px;
   font-size: 16px;
-/* }
+}
 
-.footer p{
+/* .footer p{
   
   letter-spacing:1.5px;
   padding:0px;
@@ -504,7 +504,7 @@ padding-right: 25px;
   font-weight: 500;
   overflow-wrap: anywhere;
   color: rgb(0,0,0)!important;
-} */
+}  */
 
 .footer a{
   color: rgba(0,0,0, 0.867)!important;
@@ -522,7 +522,7 @@ flex: 50%;
 justify-content: right;
 align-items: right;
 text-align: right;
-padding-right: 15px;
+padding-right: 20px;
 }
 
 .footer-details-left{
