@@ -24,7 +24,6 @@
             }
 
             
-            
             /* Parallax images */
             
              .bgimg-1,.bgimg-2,.bgimg-3 {
@@ -64,34 +63,27 @@
             display: block;
             }
 
-            
-            .alt-wrap { 
-                  display: block;
-                  position: relative;
-                  margin: 20px;
-                  color: whitesmoke;
-                }
-            
-              /* The alt text itself */
-              /* Will be added with js */
-                .alt-wrap p.alt {
-                  position: absolute;
-                  opacity: 0; /* hide initially */
-                  left: 0; right: 0; bottom: 0;
-                  margin: 0;
-                  padding: 15px;
-                  font-size: 14px;
-                  line-height: 22px;
-                  background-color: rgba(0,0,0,0.8);
-                  transition: all 300ms ease;
-                  transition-delay: 300ms;
-                }
-            
-              /* Hovering over the wrapper shows its alt p*/
-                .alt-wrap:hover > p.alt { 
-                  opacity: 1; 
-                  transition-delay: 0s;
-                }
+             .gallery-column_img:hover .alt-wrap{
+                opacity:.5;
+                color: white;
+                position: absolute;
+                 margin:15px;
+              /* transition: all 300ms ease;
+              transition-delay: 300ms;     */
+             }
+
+            .gallery-overlay-text {
+              position: absolute;
+              opacity: 0; /* hide initially */
+              left: 0; right: 0; bottom: 0;
+              margin: 0;
+              padding: 15px;
+              font-size: 14px;
+              line-height: 22px;
+              background-color: rgba(0,0,0,0.8);
+              transition: all 300ms ease;
+              transition-delay: 300ms;
+            }
 
 
             
@@ -144,7 +136,12 @@
         <br><br>
         <div class="gallery-row"> 
         <div class="gallery-column">
+            <div class="gallery-column_img"> 
             <img alt="Close-up of 16mm Projector" src="../img/gallery-1.JPG" style="width:100%">
+                <div class="gallery-overlay-text">
+                    Close-up of 16mm Projector
+                </div>
+            </div>
             <img alt="Cinema Theatre" src="../img/gallery-2.JPG" style="width:100%">
             <img alt="Close-up of 35mm Optical Sound Head" src="../img/gallery-3.JPG" style="width:100%">
             <img alt="Close-up of 35mm Projector" src="../img/gallery-4.JPG" style="width:100%">
@@ -234,24 +231,6 @@
                 document.getElementById("logo").style.lineHeight = "1.5";
             }
             }
-          
-                 // Wrap every .img in a div
-              // 1. For all items with class .img...
-              // 2. Wrap them in a div
-              $(".img").wrap('<div class="alt-wrap"/>');
-            
-            // Add alt text after each .img
-              // 1. For all items with class .img...
-              // 2. Run a function for each of them...
-              // 3. To add a p element after it
-              // 5. Containing that element's alt text
-              $(".img").each(function() {
-                $(this).after('<p class="alt">' + $(this).attr('alt') + '</p>');
-              })
-            
-            // CSS shows/hides the alt text on hover
-
-
 
 
     </script>
