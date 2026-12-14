@@ -490,7 +490,7 @@ padding-bottom: 25px;
 .footer {
   background-image:url("../img/film_strip_3.jpg");
   line-height:2.0;
-  color: rgb(0, 0, 0)!important;
+  color: #f2f2f285;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
