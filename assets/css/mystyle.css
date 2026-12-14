@@ -128,22 +128,22 @@ a:hover {
   }
   a:hover{
   color:rgb(147, 147, 147);
-}
+  }
 }
 
 .footer-link{
   a:link {
   color: rgba(255,255,255, 0.867)!important;
   text-decoration: none;
-}
-  
-/* a:visted {
-  color: rgba(120, 120, 120, 0.567)!important;
-}
-a:hover {
-  color: rgb(145, 145, 145);
-}
-} */
+  }
+    
+  a:visted {
+    color: rgba(120, 120, 120, 0.567)!important;
+  }
+  a:hover {
+    color: rgb(145, 145, 145);
+  }
+} 
 
 
 .button {
@@ -495,7 +495,7 @@ padding-right: 25px;
   font-size: 16px;
 }
 
-/* .footer p{
+.footer p{
   
   letter-spacing:1.5px;
   padding:0px;
@@ -504,7 +504,7 @@ padding-right: 25px;
   font-weight: 500;
   overflow-wrap: anywhere;
   color: rgb(0,0,0)!important;
-}  */
+} 
 
 .footer a{
   color: rgba(0,0,0, 0.867)!important;
@@ -620,32 +620,6 @@ div.team-item div.details{
     flex-direction: column;}
 }
 
-
-
-
-.homepage-event img{
-  width: 100%;
-  height: 100px;
-  object-fit: cover;  
-}
-/* 
-.homepage-event h4{
-  font-style: bold;
-  font-size:20px;
-  margin-top:-1px;
-}
-
-
-.homepage-event h6{
-  color:grey;
-  font-size:18px;
-  margin-top:-25px;
-}
-
-div.homepage-event:hover {
-  border: 1px solid #777
-} */
-
 @media screen and (max-width:400px) {
   div.homepage-screening-container  {
     flex-direction: column;}
@@ -664,6 +638,7 @@ div.homepage-event:hover {
   div.screening-container  {
     flex-direction: column;}
   }
+
 .screening-container div{
   width: 225px;
   position: relative;
