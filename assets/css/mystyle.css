@@ -625,7 +625,8 @@ div.team-item div.details{
 }
 
 .team-item-overlay-text {
-
+   font-size: 20px;
+  color: #FFFFFF;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -639,8 +640,8 @@ div.team-item div.details{
 }
 
 .team-item-overlay-text span{
-  font-size: 20px;
-  color: #FFFFFF;
+  font-size: 14px;  
+  color: #CFCFCF!;
 }
 
 
