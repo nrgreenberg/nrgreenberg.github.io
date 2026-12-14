@@ -490,7 +490,7 @@ padding-bottom: 25px;
 .footer {
   background-image:url("../img/film_strip_3.jpg");
   line-height:2.0;
-  color: #f2f2f285;
+  color: #f2f2f2d9;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
@@ -513,7 +513,7 @@ padding-bottom: 25px;
 
 
 .footer a:link {
-  color: #ffffff85;
+  color: #f2f2f2d9;
   text-decoration: none;
   }
     
@@ -646,7 +646,7 @@ div.team-item div.details{
 
 .team-item-overlay-text span{
   font-size: 14px;  
-  color: #CFCFCF!;
+  color: #f2f2f2d9;
 }
 
 
