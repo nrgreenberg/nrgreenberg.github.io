@@ -138,13 +138,13 @@ a:hover {
   text-decoration: none;
 } */
   
-a:visted {
+/* a:visted {
   color: rgba(120, 120, 120, 0.567)!important;
 }
 a:hover {
   color: rgb(145, 145, 145);
 }
-}
+} */
 
 
 .button {
@@ -480,30 +480,38 @@ background-repeat:no-repeat;
 background-size:cover;
 background-position: center;
 bottom:0px;
+padding-right: 25px;
 } 
 
 .footer {
   background-image:url("../img/film_strip_3.jpg");
-  padding-right: 25px;
   line-height:2.0;
   color: rgb(0, 0, 0)!important;
-}
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  letter-spacing:1.5px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  padding:0px;
+  font-size: 16px;
+/* }
 
 .footer p{
-  font-size: 16px;
+  
   letter-spacing:1.5px;
   padding:0px;
-  letter-spacing:1.5px;
+  
   line-height:2.0;
   font-weight: 500;
   overflow-wrap: anywhere;
   color: rgb(0,0,0)!important;
-}
+} */
 
 .footer a{
   color: rgba(0,0,0, 0.867)!important;
   text-decoration: none;
-  }
+}
   
 
 .footer-container {  
