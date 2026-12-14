@@ -340,7 +340,9 @@ p.info {
                 float: none;
             }
             }
-              
+.logo{
+  font-size: 32px;
+}
 
 ul.topnav {
   list-style-type: none;
