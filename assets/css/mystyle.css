@@ -702,7 +702,7 @@ div.desc {
   background: url(../img/film-strip-2.jpg);
   -webkit-background-clip: text;
   background-clip: text;
-  color: transparent;
+  /* color: transparent; */
   background-attachment: fixed;
   margin-top: 30px;
   margin-bottom: 30px;
