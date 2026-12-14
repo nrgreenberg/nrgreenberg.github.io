@@ -483,6 +483,8 @@ background-size:cover;
 background-position: center;
 bottom:0px;
 padding-right: 25px;
+padding-top: 25px;
+padding-bottom: 25px;
 } 
 
 .footer {
@@ -511,7 +513,12 @@ padding-right: 25px;
 } 
 
 .footer a{
-  color: rgba(0,0,0, 0.867)!important;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.footer a:hover{
+  color: #FFFFFF;
   text-decoration: none;
 }
   
@@ -527,6 +534,13 @@ justify-content: right;
 align-items: right;
 text-align: right;
 padding-right: 20px;
+  a:hover{
+  color: #FFFFFF;
+  text-decoration: none;}
+  a{
+  color: #FFFFFF;
+  text-decoration: none;
+}
 }
 
 .footer-details-left{
@@ -534,6 +548,14 @@ flex: 50%;
 text-align: left;
 justify-content: left;
 align-items: left;
+margin-left:30px;
+    a:hover{
+  color: #FFFFFF;
+  text-decoration: none;}
+  a{
+  color: #FFFFFF;
+  text-decoration: none;
+}
 }
 
 @media screen and (max-width:400px) {
@@ -604,8 +626,7 @@ div.team-item div.details{
 }
 
 .team-item-overlay-text {
-  color: white;
-  font-size: 20px;
+
   position: absolute;
   top: 50%;
   left: 50%;
@@ -616,6 +637,11 @@ div.team-item div.details{
   -webkit-transform: translate(-50%, -50%);
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
+}
+
+.team-item-overlay-text span{
+  font-size: 20px;
+  color: #FFFFFF;
 }
 
 
